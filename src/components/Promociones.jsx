@@ -1,45 +1,48 @@
-import React from 'react'
+import promo1 from '../assets/images/promociones/promo1.webp'
+import promo2 from '../assets/images/promociones/promo2.jpg' 
+import promo3 from '../assets/images/promociones/promo3.jpg'
+
 
 function Promociones() {
   return (
-    <section class="overflow-hidden bg-[#adadad] my-0 py-3">
-      <div class="overflow-hidden relative">
+    <section className="overflow-hidden bg-[#adadad] my-0 py-3">
+      <div className="overflow-hidden relative">
         <div
-          class="w-max animate-scroll hover:animation-paused flex items-center gap-4"
+          className="w-max animate-scroll hover:animation-paused flex items-center gap-4"
         >
           <img
-            class="h-40 inline-block"
-            src="/assets/images/promociones/promo1.webp"
+            className="h-40 inline-block"
+            src={promo1}
             alt="promo"
           />
 
           <img
-            class="h-40 inline-block"
-            src="/assets/images/promociones/promo2.jpg"
+            className="h-40 inline-block"
+            src={promo2}
             alt="promo"
           />
 
           <img
-            class="h-40 inline-block"
-            src="/assets/images/promociones/promo3.jpg"
+            className="h-40 inline-block"
+            src={promo3}
             alt="promo"
           />
 
           <img
-            class="h-40 inline-block"
-            src="/assets/images/promociones/promo1.webp"
+            className="h-40 inline-block"
+            src={promo1}
             alt="promo"
           />
 
           <img
-            class="h-40 inline-block"
-            src="/assets/images/promociones/promo2.jpg"
+            className="h-40 inline-block"
+            src={promo2}
             alt="promo"
           />
 
           <img
-            class="h-40 inline-block"
-            src="/assets/images/promociones/promo3.jpg"
+            className="h-40 inline-block"
+            src={promo3}
             alt="promo"
           />
         </div>
